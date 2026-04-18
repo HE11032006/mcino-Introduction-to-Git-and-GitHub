@@ -4,7 +4,7 @@
 
 # Author: Upkar Lidder (IBM)
 # Addtional Authors:
-# <your Github username>
+# <HE11032006>
 
 # Input:
 # p, principal amount
@@ -18,7 +18,7 @@ echo "Enter the principal:"
 read p
 echo "Enter rate of interest per year:"
 read r
-echo "Enter time period in years:"
+echo "Enter time in years:"
 read t
 
 s=$(expr $p \* $t \* $r / 100)
